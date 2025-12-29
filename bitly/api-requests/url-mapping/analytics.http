@@ -1,0 +1,5 @@
+### GET request to get all Urls by user
+GET http://localhost:8080/api/urls/analytics/Izfix1Fb?startDate=2025-12-01T00:00:00&endDate=2025-12-07T23:59:59
+Authorization: Bearer {{token}}
+
+###

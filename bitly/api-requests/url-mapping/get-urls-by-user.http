@@ -1,0 +1,7 @@
+### GET request to get all Urls by user
+GET http://localhost:8080/api/urls/myurls
+Authorization: Bearer {{token}}
+
+
+> {% client.global.set("shortUrl", response.body.shortUrl) %}
+###

@@ -1,0 +1,5 @@
+### GET request Validate JWT Token
+GET http://localhost:8080/api/auth/public/validate
+Authorization: Bearer {{token}}
+
+###
